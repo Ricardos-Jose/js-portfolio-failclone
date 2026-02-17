@@ -1,0 +1,74 @@
+body,
+dl,
+dt,
+span,
+dd {
+  margin: 0;
+}
+ul,
+dl,
+dt {
+  list-style: none;
+}
+li {
+  cursor: pointer;
+}
+a {
+  text-decoration: none;
+  color: #222;
+}
+.flex {
+  display: flex;
+  gap: 20px;
+}
+
+section.js {
+  display: none;
+}
+
+section.js.ativo {
+  display: block;
+}
+header {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+nav {
+  padding: 20px;
+  align-items: center;
+}
+
+.mais p.null {
+  display: none;
+}
+
+.mais p.null.ativo {
+  display: block;
+}
+
+span.product-vant {
+  display: block;
+}
+
+dl {
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+dd {
+  display: none;
+}
+
+dd.ativo {
+  display: block;
+}
+
+dt::after {
+  content: '⤵';
+  margin: 4px;
+}
+
+dt.ativo::after {
+  content: '⤴';
+}
