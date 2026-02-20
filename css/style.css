@@ -72,3 +72,24 @@ dt::after {
 dt.ativo::after {
   content: '⤴';
 }
+
+img {
+  max-width: 300px;
+  max-height: 100%;
+  z-index: 5;
+  display: block;
+}
+
+.img-ativa {
+  display: none;
+}
+
+.fourAtive {
+  display: flex;
+  gap: 30px;
+  flex-grow: 1;
+}
+
+.aparecer {
+  display: block;
+}

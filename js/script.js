@@ -53,3 +53,48 @@ dtIntList.forEach((dtElement, index) => {
     activeDd(index);
   });
 });
+
+//
+
+const img = document.querySelector('.img-smooth img');
+const fourSection = document.querySelector('.img-smooth');
+const sarc = img.getAttribute('src');
+const divElement = document.querySelector('.img-smooth div');
+console.log(sarc);
+
+console.log(fourSection.children);
+let functionVezes = 0;
+function createElements() {
+  functionVezes += 1;
+  const foco = document.createElement('span');
+  foco.innerText = 'Foco';
+  foco.classList.add('fourAtive');
+  const forca = document.createElement('span');
+  forca.innerText = 'Força';
+  forca.classList.add('fourAtive');
+  const fe = document.createElement('span');
+  fe.innerText = 'Fé';
+  fe.classList.add('fourAtive');
+  const cafe = document.createElement('span');
+  cafe.innerText = 'Café';
+  cafe.classList.add('fourAtive');
+  fourSection.appendChild(foco);
+  fourSection.appendChild(forca);
+  fourSection.appendChild(fe);
+  fourSection.appendChild(cafe);
+  console.log(functionVezes);
+}
+
+divElement.addEventListener('click', priorityClick);
+
+function priorityClick() {
+  img.classList.toggle('img-ativa');
+  divElement.classList.add('div-ativa');
+  if (functionVezes < 1) {
+    createElements();
+  } else {
+    img.classList.add('aparecer');
+  }
+}
+
+//
